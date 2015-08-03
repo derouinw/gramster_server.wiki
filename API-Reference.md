@@ -14,8 +14,8 @@
         "time"        : 1437847674806,
         "updated"     : 1438474024615,
         "likes"       : 1,
-        "tags"        : [] ,
-        "comments"    : []
+        "tags"        : [ "#first", "#hashtag" ] ,
+        "comments"    : [ "great post!", "love it" ]
     }
 
 ## View recent images
