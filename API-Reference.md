@@ -28,9 +28,7 @@ List of `10` most recently updated posts
 
 ## Update a post
 
-### Like
-
-`POST /api/image/:id`
+`POST /api/image/update/:id`
 
 **Params:**
 
