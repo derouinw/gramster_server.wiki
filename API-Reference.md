@@ -7,14 +7,14 @@
 **Response:**
 
     {
-        "_id"   : "kXhKyt8RgOUhgcHRhABPrF",
-        "title" : "image_title",
-        "path"  : "kXhKyt8RgOUhgcHRhABPrF.png",
+        "_id"         : "kXhKyt8RgOUhgcHRhABPrF",
+        "title"       : "image_title",
+        "path"        : "kXhKyt8RgOUhgcHRhABPrF.png",
         "description" : "image description",
-        "time"  : 1437847674806,
+        "time"        : 1437847674806,
         "updated"     : 1438474024615,
-        "likes" : 1,
-        "tags": [] ,
+        "likes"       : 1,
+        "tags"        : [] ,
         "comments"    : []
     }
 
